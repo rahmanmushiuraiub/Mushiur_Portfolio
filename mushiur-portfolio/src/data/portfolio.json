@@ -1,0 +1,186 @@
+{
+  "profile": {
+    "name": "Md Mushiur Rahman",
+    "shortName": "Mushiur",
+    "tagline": "If debugging is the process of removing software bugs, then programming must be the process of putting them in.",
+    "taglineAuthor": "— Edsger Dijkstra",
+    "role": "Machine Learning & Data Management Engineer",
+    "specialization": "ML · NLP · LLM · Backend · Robotics",
+    "location": "Dhaka, Bangladesh",
+    "yearsOfExperience": "2+",
+    "bio": "I'm a Computer Science & Engineering student at AIUB with a 3.93 GPA, specializing in machine learning, natural language processing, and database management. I build intelligent systems — from AI chatbots to robotics — and I'm driven by a passion for creating innovative digital solutions that make a real impact.",
+    "social": {
+      "github": "https://github.com/rahmanmushiuraiub",
+      "linkedin": "",
+      "email": "mushiurrehman1610917670@gmail.com",
+      "phone": "+8801728201634",
+      "website": ""
+    }
+  },
+  "skills": {
+    "categories": [
+      { "name": "Languages", "items": ["Python", "PHP", "C#", "JavaScript", "SQL", "Java", "C++"] },
+      { "name": "AI & ML", "items": ["Natural Language Processing", "Large Language Models", "Machine Learning", "DistilBERT", "XGBoost", "scikit-learn"] },
+      { "name": "Backend & DB", "items": ["FastAPI", "MySQL", "Database Management", "Data Structures", "REST APIs"] },
+      { "name": "Tools & Platforms", "items": ["Git", "VS Code", "Oracle", "Hugging Face", "Railway", "Netlify", "Vercel"] }
+    ]
+  },
+  "experience": [
+    {
+      "company": "Dhaka WASA",
+      "role": "Intern Website Developer",
+      "period": "2025 — Present",
+      "location": "Karwan Bazar, Dhaka",
+      "summary": "Supporting web development and maintenance at the MIS Billing Sector of Dhaka Water Supply and Sewerage Authority.",
+      "highlights": [
+        "Assist in website development, maintenance, and web-based system support at the head office",
+        "Work within the MIS Billing Sector to streamline digital reporting and billing interfaces",
+        "Gain hands-on experience in enterprise-level web systems and government IT infrastructure"
+      ]
+    },
+    {
+      "company": "AIUB — Academic Projects",
+      "role": "Full Stack Developer & ML Engineer",
+      "period": "2022 — Present",
+      "location": "Dhaka, Bangladesh",
+      "summary": "Built a diverse range of software projects across web, ML, and embedded systems as part of academic and personal initiatives.",
+      "highlights": [
+        "Developed AgriBot v4 — an agricultural AI chatbot using DistilBERT, FastAPI, and XGBoost deployed on Hugging Face, Railway and Netlify",
+        "Built Smart Data Analyzer using Python and MySQL for automated data analysis and visual reporting",
+        "Created Event Management App with PHP and MySQL — full-featured platform with payments integration"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "agribot",
+      "title": "AgriBot v4",
+      "subtitle": "Agricultural AI Chatbot",
+      "description": "An intelligent agricultural chatbot powered by DistilBERT intent classification and XGBoost predictive models. Deployed across Hugging Face, Railway (FastAPI backend), and Netlify (React frontend).",
+      "stack": ["Python", "FastAPI", "DistilBERT", "XGBoost", "React", "Hugging Face"],
+      "role": "ML Engineer & Full Stack Developer",
+      "year": "2025",
+      "link": "https://agribotmushiurmachinereply.netlify.app",
+      "highlight": true
+    },
+    {
+      "id": "smart-data-analyzer",
+      "title": "Smart Data Analyzer",
+      "subtitle": "Data Analysis & Visualization",
+      "description": "A Python and MySQL-powered tool for automated data analysis and visualization, enabling users to explore datasets and generate meaningful visual reports instantly.",
+      "stack": ["Python", "MySQL", "Data Visualization"],
+      "role": "Developer",
+      "year": "2024",
+      "link": "",
+      "highlight": false
+    },
+    {
+      "id": "event-management",
+      "title": "Event Management App",
+      "subtitle": "Full-Stack Web Platform",
+      "description": "A complete event and user management platform with integrated payment processing, built with a full LAMP stack.",
+      "stack": ["HTML", "CSS", "JavaScript", "PHP", "MySQL"],
+      "role": "Full Stack Developer",
+      "year": "2024",
+      "link": "",
+      "highlight": false
+    },
+    {
+      "id": "game-spark-arena",
+      "title": "Game Spark Arena",
+      "subtitle": "Role-Based Gaming Platform",
+      "description": "A C# and MySQL-backed role-based gaming platform with multi-user authentication, game session management, and leaderboard tracking.",
+      "stack": ["C#", "MySQL Server"],
+      "role": "Backend Developer",
+      "year": "2023",
+      "link": "",
+      "highlight": false
+    },
+    {
+      "id": "hotel-management",
+      "title": "Hotel Management System",
+      "subtitle": "Enterprise Java Application",
+      "description": "A multi-role Java system handling bookings, staff management, purchase orders, and payment processing for hotel operations.",
+      "stack": ["Java", "MySQL"],
+      "role": "Developer",
+      "year": "2023",
+      "link": "",
+      "highlight": false
+    },
+    {
+      "id": "smart-parking",
+      "title": "Smart Parking System",
+      "subtitle": "Arduino Embedded System",
+      "description": "An Arduino-based automated vehicle detection and gate control system using ultrasonic sensors for hands-free parking management.",
+      "stack": ["Arduino", "C++", "Sensors"],
+      "role": "Hardware & Software Engineer",
+      "year": "2024",
+      "link": "",
+      "highlight": false
+    }
+  ],
+  "education": [
+    {
+      "institution": "American International University Bangladesh",
+      "degree": "BSc in Computer Science & Engineering",
+      "period": "2023 — Present",
+      "grade": "CGPA: 3.93 / 4.0",
+      "note": "Dean's Award recipient — 5 consecutive semesters"
+    },
+    {
+      "institution": "Shaheed Police Smrity School & College",
+      "degree": "Higher Secondary Certificate (Science)",
+      "period": "2019 — 2021",
+      "grade": "GPA: 5.0 / 5.0",
+      "note": ""
+    }
+  ],
+  "awards": [
+    {
+      "title": "Dean's Award × 5",
+      "issuer": "American International University Bangladesh",
+      "description": "Awarded for academic excellence across 5 consecutive semesters: Spring 2023–24, Fall 2023–24, Spring 2024–25, Fall 2024–25, and Fall 2025–26.",
+      "year": "2023–2026"
+    },
+    {
+      "title": "National Robotics Championship 2025",
+      "issuer": "Bangladesh",
+      "description": "Awarded as an active participant in the National Robotics Championship 2025.",
+      "year": "2025"
+    },
+    {
+      "title": "NSU Robo Tech Fest 2025",
+      "issuer": "North South University",
+      "description": "Awarded as an active participant in the NSU Robo Tech Fest 2025.",
+      "year": "2025"
+    }
+  ],
+  "memberships": [
+    {
+      "org": "Global Youth Leadership Center",
+      "role": "General Member",
+      "description": "Empowers youth to become impactful leaders, fostering global collaboration and innovation for sustainable change."
+    },
+    {
+      "org": "Best Diplomats Summit 2025",
+      "role": "Bangladeshi Delegate",
+      "description": "Invited as a Bangladeshi delegate to the Best Diplomats Summit organized in Istanbul, Türkiye, Oct 31 – Nov 3, 2025."
+    },
+    {
+      "org": "Amnesty International",
+      "role": "Petition Writer",
+      "description": "Contributing to human rights advocacy through petition writing and awareness campaigns."
+    },
+    {
+      "org": "AIUB Robotics Crew",
+      "role": "Member",
+      "description": "Active member of the university's official robotics team, participating in competitions and collaborative builds."
+    },
+    {
+      "org": "Arc Strike",
+      "role": "Member",
+      "description": "Member of the competitive robotics group focused on advanced robot design and engineering challenges."
+    }
+  ],
+  "testimonials": []
+}
